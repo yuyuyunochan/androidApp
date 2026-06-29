@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name" translatable="false">GitView</string>
+    <string name="error_title">Ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="empty_list">Репозитории не найдены</string>
+    <string name="open_in_browser">Открыть в браузере</string>
+    <string name="license">Лицензия</string>
+    <string name="no_readme">README не найден</string>
+    <string name="stars">Stars</string>
+    <string name="forks">Forks</string>
+    <string name="watchers">Watchers</string>
+    <string name="auth_title">Введите GitHub токен</string>
+    <string name="token_label">Personal Access Token</string>
+    <string name="sign_in">Войти</string>
+    <string name="screen_repositories">Репозитории</string>
+    <string name="logout">Выйти</string>
+    <string name="back">Назад</string>
+</resources>
